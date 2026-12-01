@@ -3,29 +3,32 @@ msgstr ""
 "Project-Id-Version: suse-desktop-translations\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-01 13:05+0000\n"
-"PO-Revision-Date: 2017-05-16 14:43+0000\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"PO-Revision-Date: 2026-12-02 01:13+0000\n"
+"Last-Translator: hanifa syakila putri <hannyjakrapatrsupha@gmail.com>\n"
+"Language-Team: Malay <https://l10n.opensuse.org/projects/suse-desktop-"
+"translations/main/ms/>\n"
 "Language: ms\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.12\n"
 
 #: com.langorigami.TreeMaker.desktop.in.h:1
 msgid "Origami Designer"
-msgstr ""
+msgstr "Pereka Origami"
 
 #: firefox-esr.desktop.in.h:1
 msgid "Firefox ESR"
-msgstr ""
+msgstr "Firefox ESR"
 
 #: firefox-esr.desktop.in.h:2 firefox.desktop.in.h:2 seamonkey.desktop.in.h:2
 msgid "Web Browser"
-msgstr ""
+msgstr "Pelayar web"
 
 #: firefox-esr.desktop.in.h:3 firefox.desktop.in.h:3
 msgid "Browse the Web"
-msgstr ""
+msgstr "Layari Web"
 
 #: firefox-esr.desktop.in.h:4 firefox.desktop.in.h:4
 msgid "New Window"
@@ -37,74 +40,72 @@ msgstr "Tetingkap Persendirian Baharu"
 
 #: firefox-esr.desktop.in.h:6 firefox.desktop.in.h:6
 msgid "Profile Manager"
-msgstr ""
+msgstr "Pengurus Profil"
 
 #: firefox.desktop.in.h:1
 msgid "Firefox"
-msgstr ""
+msgstr "Firefox"
 
 #: installation.desktop.in.h:1
 msgid "Installation"
-msgstr ""
+msgstr "Pemasangan"
 
 #: installation.desktop.in.h:2
 msgid "Install the system from online repositories"
-msgstr ""
+msgstr "Pasang sistem daripada repositori dalam talian"
 
 #: seamonkey-composer.desktop.in.h:1
 msgid "SeaMonkey Composer"
-msgstr ""
+msgstr "SeaMonkey Composer"
 
 #: seamonkey-composer.desktop.in.h:2
 msgid "Web Page Creation"
-msgstr ""
+msgstr "Penciptaan Halaman Web"
 
 #: seamonkey-composer.desktop.in.h:3
 msgid "Create web pages with SeaMonkey"
-msgstr ""
+msgstr "Cipta halaman web dengan SeaMonkey"
 
 #: seamonkey-mail.desktop.in.h:1
 msgid "SeaMonkey Mail"
-msgstr ""
+msgstr "Mel SeaMonkey"
 
 #: seamonkey-mail.desktop.in.h:2
 msgid "Mail Client"
-msgstr ""
+msgstr "Klien Mel"
 
 #: seamonkey-mail.desktop.in.h:3
 msgid "Read Mail with SeaMonkey"
-msgstr ""
+msgstr "Baca Mel dengan SeaMonkey"
 
 #: seamonkey.desktop.in.h:1
 msgid "SeaMonkey"
-msgstr ""
+msgstr "SeaMonkey"
 
 #: seamonkey.desktop.in.h:3
 msgid "SeaMonkey browser"
-msgstr ""
+msgstr "Pelayar SeaMonkey"
 
 #: snd.desktop.in.h:1
-#, fuzzy
 msgid "Snd"
-msgstr "Bunyi"
+msgstr "Snd"
 
 #: snd.desktop.in.h:2
-#, fuzzy
 msgid "the Snd sound editor"
 msgstr "Editor Menu"
 
 #: thunderbird-esr.desktop.in.h:1
 msgid "Thunderbird"
-msgstr ""
+msgstr "Thunderbird"
 
 #: thunderbird-esr.desktop.in.h:2
 msgid "Mail/News Client"
-msgstr ""
+msgstr "Klien Mel/Berita"
 
 #: upgrade.desktop.in.h:1
 msgid "Upgrade"
-msgstr ""
+msgstr "Naik taraf"
 
 #: upgrade.desktop.in.h:2
 msgid "Upgrade an already installed system from online repositories"
-msgstr ""
+msgstr "Naik taraf sistem yang telah dipasang daripada repositori dalam talian"
