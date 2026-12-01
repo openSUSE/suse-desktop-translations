@@ -4,8 +4,8 @@ msgstr ""
 "Project-Id-Version: suse-desktop-translations\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-01 13:05+0000\n"
-"PO-Revision-Date: 2026-11-20 06:13+0000\n"
-"Last-Translator: Febrian SF <febrian.xiii@gmail.com>\n"
+"PO-Revision-Date: 2026-12-02 01:13+0000\n"
+"Last-Translator: hanifa syakila putri <hannyjakrapatrsupha@gmail.com>\n"
 "Language-Team: Indonesian <https://l10n.opensuse.org/projects/suse-desktop-"
 "translations/main/id/>\n"
 "Language: id\n"
@@ -13,22 +13,21 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12\n"
 
 #: com.langorigami.TreeMaker.desktop.in.h:1
 msgid "Origami Designer"
-msgstr ""
+msgstr "Desainer Origami"
 
 #: firefox-esr.desktop.in.h:1
 msgid "Firefox ESR"
-msgstr "Firefox"
+msgstr "Firefox ESR"
 
 #: firefox-esr.desktop.in.h:2 firefox.desktop.in.h:2 seamonkey.desktop.in.h:2
 msgid "Web Browser"
 msgstr "Peramban Web"
 
 #: firefox-esr.desktop.in.h:3 firefox.desktop.in.h:3
-#, fuzzy
 msgid "Browse the Web"
 msgstr "Jelajahi Web"
 
@@ -41,7 +40,6 @@ msgid "New Private Browsing Window"
 msgstr "Jendela Mode Pribadi Baru"
 
 #: firefox-esr.desktop.in.h:6 firefox.desktop.in.h:6
-#, fuzzy
 msgid "Profile Manager"
 msgstr "Pengelola Profil"
 
@@ -75,11 +73,11 @@ msgstr "Surel SeaMonkey"
 
 #: seamonkey-mail.desktop.in.h:2
 msgid "Mail Client"
-msgstr "Klien Mail"
+msgstr "Surel Klien"
 
 #: seamonkey-mail.desktop.in.h:3
 msgid "Read Mail with SeaMonkey"
-msgstr "Baca SUrel dengan SeaMonkey"
+msgstr "Baca Surel dengan SeaMonkey"
 
 #: seamonkey.desktop.in.h:1
 msgid "SeaMonkey"
@@ -98,7 +96,6 @@ msgid "the Snd sound editor"
 msgstr "penyunting suara Snd"
 
 #: thunderbird-esr.desktop.in.h:1
-#, fuzzy
 msgid "Thunderbird"
 msgstr "Thunderbird"
 
