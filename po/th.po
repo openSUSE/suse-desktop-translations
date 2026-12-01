@@ -7,8 +7,8 @@ msgstr ""
 "Project-Id-Version: suse-desktop-translations\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-01 13:05+0000\n"
-"PO-Revision-Date: 2025-07-28 10:59+0000\n"
-"Last-Translator: \"Pongsakorn S.\" <opensuse@xerusion.me>\n"
+"PO-Revision-Date: 2026-12-02 01:13+0000\n"
+"Last-Translator: hanifa syakila putri <hannyjakrapatrsupha@gmail.com>\n"
 "Language-Team: Thai <https://l10n.opensuse.org/projects/suse-desktop-"
 "translations/main/th/>\n"
 "Language: th\n"
@@ -16,16 +16,15 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.12.2\n"
+"X-Generator: Weblate 2026.12\n"
 
 #: com.langorigami.TreeMaker.desktop.in.h:1
 msgid "Origami Designer"
-msgstr ""
+msgstr "นักออกแบบโอริงามิ"
 
 #: firefox-esr.desktop.in.h:1
-#, fuzzy
 msgid "Firefox ESR"
-msgstr "Firefox"
+msgstr "Firefox ESR"
 
 #: firefox-esr.desktop.in.h:2 firefox.desktop.in.h:2 seamonkey.desktop.in.h:2
 msgid "Web Browser"
@@ -53,11 +52,11 @@ msgstr "Firefox"
 
 #: installation.desktop.in.h:1
 msgid "Installation"
-msgstr ""
+msgstr "การติดตั้ง"
 
 #: installation.desktop.in.h:2
 msgid "Install the system from online repositories"
-msgstr ""
+msgstr "ติดตั้งระบบจากคลังซอฟต์แวร์ออนไลน์"
 
 #: seamonkey-composer.desktop.in.h:1
 msgid "SeaMonkey Composer"
@@ -101,7 +100,7 @@ msgstr "เครื่องมือแก้ไขแฟ้มเสียง
 
 #: thunderbird-esr.desktop.in.h:1
 msgid "Thunderbird"
-msgstr ""
+msgstr "Thunderbird"
 
 #: thunderbird-esr.desktop.in.h:2
 msgid "Mail/News Client"
@@ -109,8 +108,8 @@ msgstr "รับ/ส่งจดหมายอิเลกทรอนิก�
 
 #: upgrade.desktop.in.h:1
 msgid "Upgrade"
-msgstr ""
+msgstr "อัปเกรด"
 
 #: upgrade.desktop.in.h:2
 msgid "Upgrade an already installed system from online repositories"
-msgstr ""
+msgstr "อัปเกรดระบบที่ติดตั้งไว้แล้วจากคลังซอฟต์แวร์ออนไลน์"
