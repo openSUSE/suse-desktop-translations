@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: suse-desktop-translations\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-01 13:05+0000\n"
-"PO-Revision-Date: 2026-12-02 01:14+0000\n"
+"PO-Revision-Date: 2026-12-03 02:13+0000\n"
 "Last-Translator: hanifa syakila putri <hannyjakrapatrsupha@gmail.com>\n"
 "Language-Team: Acholi <https://l10n.opensuse.org/projects/suse-desktop-"
 "translations/main/ach/>\n"
@@ -105,12 +105,14 @@ msgstr "purugram me yubo dwan me Snd"
 
 #: thunderbird-esr.desktop.in.h:2
 msgid "Mail/News Client"
-msgstr ""
+msgstr "Purugram me waraga ki lok me Intanet"
 
 #: upgrade.desktop.in.h:1
 msgid "Upgrade"
-msgstr ""
+msgstr "Medo rwom"
 
 #: upgrade.desktop.in.h:2
 msgid "Upgrade an already installed system from online repositories"
 msgstr ""
+"Med rwom purugram ma dong kiketo i kompyuta ki i kabedo me kano purugram me "
+"Intanet"
